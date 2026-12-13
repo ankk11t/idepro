@@ -1,0 +1,7 @@
+Item_ID,Category,Component_or_Service,Part_Number_or_Spec,Qty,Unit_Cost_Proto_USD,Unit_Cost_1k_USD,Vendor,Lead_Time_Days,Notes
+1,Compute,Main Microcontroller,ESP32-S3-WROOM-1,1,3.80,2.45,Mouser / LCSC,7,Dual-core Wi-Fi + BLE
+2,Sensing,Primary Sensor Module,BME280 / Industrial Probe,1,2.50,1.40,DigiKey,5,Calibrated digital bus
+3,Power,Power Management & BMS,TP4056 + Buck Regulator,1,1.20,0.55,LCSC,7,Reverse-polarity protected
+4,Enclosure,Protective Housing,IP65 UV-Stabilized ABS,1,4.50,1.90,Custom / Catalog,14,Weather-sealed
+5,PCB,4-Layer Custom PCB,FR4 1.6mm ENIG Finish,1,3.00,0.85,JLCPCB,6,Includes solder stencil
+6,Cloud,Telemetry & Storage,MQTT Broker + Postgres (per device/mo),1,0.40,0.15,AWS / Supabase,0,Recurring monthly OPEX
